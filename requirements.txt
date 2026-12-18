@@ -1,0 +1,9 @@
+faster-whisper
+numpy
+opencv-python
+Pillow
+sounddevice
+requests
+av<19
+zh2ru-idterms
+pyinstaller
